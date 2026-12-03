@@ -8,7 +8,7 @@ const SUPABASE_PUBLISHABLE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY |
 // !! PAKEISKITE SAVO SLAPTAŽODŽIU !!
 const ADMIN_PASSWORD = '55555';
 
-const supabase = SUPABASE_URL && SUPABASE_ANON_KEY
+const supabase = SUPABASE_URL && SUPABASE_PUBLISHABLE_KEY
   ? createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY)
   : null;
 // Unikalus įrenginio ID (generuojamas vieną kartą)
