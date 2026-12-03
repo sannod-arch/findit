@@ -9,7 +9,7 @@ const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY || "";
 const ADMIN_PASSWORD = '55555';
 
 const supabase = SUPABASE_URL && SUPABASE_ANON_KEY
-  ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+  ? createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY)
   : null;
 // Unikalus įrenginio ID (generuojamas vieną kartą)
 const DEVICE_ID = (() => {
